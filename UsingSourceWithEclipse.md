@@ -26,7 +26,7 @@
 |:---------------|:----------------|
 | `src/`       | Library source code. |
 | `demo/`      | Log demo as seen [here](http://allen-sauer.com/com.allen_sauer.gwt.log.demo.LogDemo/LogDemo.html). |
-| `getting-started/`   | The sample application from the [GettingStarted wiki](https://github.com/fredsa/gwt-log/blob/wiki/GettingStarted.md). |
+| `getting-started/`   | The sample application from the [GettingStarted wiki](https://github.com/fredsa/gwt-log/wiki/GettingStarted). |
 | `test/`      | Skeleton launch configuration for quick testing. |
 | `build/`     | ant build output |
 | `war/`       | Web resrouces |

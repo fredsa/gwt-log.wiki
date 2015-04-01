@@ -36,7 +36,7 @@ Try the [logging demo](http://allen-sauer.com/com.allen_sauer.gwt.log.demo.LogDe
 
 # Adding gwt-log to an (Eclipse) GWT Project #
 
-  1. Download the latest [gwt-log-&lt;version&gt;.jar](https://github.com/fredsa/gwt-log/blob/wiki/Downloads.md) and place it in a convenient locatigwt-log-&lt;version&gt;.jaron.
+  1. Download the latest [gwt-log-&lt;version&gt;.jar](https://github.com/fredsa/gwt-log/wiki/Downloads) and place it in a convenient locatigwt-log-&lt;version&gt;.jaron.
     * Note for Maven users: Releases are also available in [Maven Central](http://search.maven.org/#search%7Cga%7C1%7Ccom.allen-sauer.gwt.log) with groupId `com.allen-sauer.gwt.log` and artifact `gwt-log`.
   1. Create a GWT Eclipse project as instructed here: http://www.gwtproject.org/usingeclipse.html#creating
   1. Add the gwt-log jar to your project via one of these two methods:
@@ -74,7 +74,7 @@ Try the [logging demo](http://allen-sauer.com/com.allen_sauer.gwt.log.demo.LogDe
     <inherits name="com.allen_sauer.gwt.log.gwt-log-ERROR" />
     <extend-property name="log_level" values="DEBUG"/>
     ```
-  1. (Optional) if you want to play with the demo (examples), you'll need to grab those from the [demo directory](https://github.com/fredsa/gwt-log/tree/master/Log/demo) as there is no jar file for the demos (i.e. the `com.allen_sauer.gwt.log.demo` package). See the [Using Source with Eclipse](https://github.com/fredsa/gwt-log/blob/wiki/UsingSourceWithEclipse.md) wiki for more details.
+  1. (Optional) if you want to play with the demo (examples), you'll need to grab those from the [demo directory](https://github.com/fredsa/gwt-log/tree/master/Log/demo) as there is no jar file for the demos (i.e. the `com.allen_sauer.gwt.log.demo` package). See the [Using Source with Eclipse](https://github.com/fredsa/gwt-log/wiki/UsingSourceWithEclipse) wiki for more details.
 
 
 

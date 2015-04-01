@@ -263,7 +263,7 @@
     * Workaround for [Firebug issue 2914](http://code.google.com/p/fbug/issues/detail?id=2914), which prevented `Log.error()` and `Log.fatal()` calls from reaching the Firebug console. Thanks mcarthum!
   * **New in this release**
     * Support precision specifiers for category and class conversion characters, e.g. instead of just `%c` and `%C`, `%c{5}` or `%C{2}` are now possible. See http://logging.apache.org/log4j/1.2/apidocs/org/apache/log4j/PatternLayout.html
-    * A javadoc jar is available for [download](https://github.com/fredsa/gwt-log/blob/wiki/Downloads.md)
+    * A javadoc jar is available for [download](https://github.com/fredsa/gwt-log/wiki/Downloads)
   * **Other changes in this release**
     * No longer forward gwt-log diagnostic messages to the server.
   * **Changes under the hood**
@@ -562,7 +562,7 @@ replaced:
   * **Changes in this version**
     * Implemented deferred binding to allow for client and library related logging code to be compiled out by the GWT Compiler dead code elimination when `log_level=OFF`.
     * Changed module name from `com.allen_sauer.gwt.log.Log` to `com.allen_sauer.gwt.log.gwt-log`.
-    * Please see the updated [GettingStarted](https://github.com/fredsa/gwt-log/blob/wiki/GettingStarted.md) wiki for additional details.
+    * Please see the updated [GettingStarted](https://github.com/fredsa/gwt-log/wiki/GettingStarted) wiki for additional details.
 
 
 
